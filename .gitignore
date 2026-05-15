@@ -1,0 +1,37 @@
+# Dependencies
+node_modules/
+.npm
+
+# Environment variables
+.env
+.env.local
+
+# Test artifacts
+allure-results/
+allure-report/
+logs/
+screenshots/
+video/
+*.log
+
+# App binaries (too large for git)
+app/*.apk
+app/*.ipa
+app/*.app
+app/*.zip
+!app/.gitkeep
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor artifacts
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build artifacts
+dist/
+build/
